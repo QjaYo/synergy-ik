@@ -1,5 +1,9 @@
 # Synergy-IK
 
+## Demo
+
+### Mimicking Motion Data
+
 <table width="100%">
   <tr>
     <td align="center" width="50%">
@@ -32,6 +36,18 @@
     </td>
   </tr>
 </table>
+
+### Interactive End-Effector Control
+
+Moore-Penrose (left) and Weighted IK (right) follow the same target.
+
+**Hand target**
+
+![Interactive hand target control](docs/demo/interactive-hand.gif)
+
+**Foot target**
+
+![Interactive foot target control](docs/demo/interactive-foot.gif)
 
 ## Project overview
 
