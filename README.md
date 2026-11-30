@@ -9,32 +9,32 @@ Moore-Penrose and Weighted IK estimate a full-body pose at each frame by trackin
 <table width="100%">
   <tr>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/25f730f5-cd54-4c91-b19e-5aacc795eadf" width="100%" alt="Jumping rope motion demo"><br>
-      <a href="https://github.com/QjaYo/synergy-ik/issues/3">Jumping rope</a>
+      <img src="docs/demo/jumping-rope.gif" width="100%" alt="Jumping rope motion demo"><br>
+      <a href="docs/demo/jumping-rope.gif">Jumping rope</a>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/ad5eb313-0b4f-4f59-a311-cb7a6ccecb1d" width="100%" alt="Put down behind motion demo"><br>
-      <a href="https://github.com/QjaYo/synergy-ik/issues/4">Put down behind</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/17cc673a-1195-43ba-9ccc-e928adbd8e29" width="100%" alt="Padeburee motion demo"><br>
-      <a href="https://github.com/QjaYo/synergy-ik/issues/5">Padeburee</a>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/3086766f-ed0e-4e82-a2b4-421ad8e2ed47" width="100%" alt="Dancing1 motion demo"><br>
-      <a href="https://github.com/QjaYo/synergy-ik/issues/6">Dancing1</a>
+      <img src="docs/demo/put-down-behind.gif" width="100%" alt="Put down behind motion demo"><br>
+      <a href="docs/demo/put-down-behind.gif">Put down behind</a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/53856c43-50db-401b-afd1-2ead996a0b79" width="100%" alt="Dancing2 motion demo"><br>
-      <a href="https://github.com/QjaYo/synergy-ik/issues/10">Dancing2</a>
+      <img src="docs/demo/padeburee.gif" width="100%" alt="Padeburee motion demo"><br>
+      <a href="docs/demo/padeburee.gif">Padeburee</a>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/6b9f89c8-4762-4eb5-ad91-2ad170757768" width="100%" alt="Run stop motion demo"><br>
-      <a href="https://github.com/QjaYo/synergy-ik/issues/8">Run stop</a>
+      <img src="docs/demo/dancing-1.gif" width="100%" alt="Dancing1 motion demo"><br>
+      <a href="docs/demo/dancing-1.gif">Dancing1</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/demo/dancing-2.gif" width="100%" alt="Dancing2 motion demo"><br>
+      <a href="docs/demo/dancing-2.gif">Dancing2</a>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/demo/run-stop.gif" width="100%" alt="Run stop motion demo"><br>
+      <a href="docs/demo/run-stop.gif">Run stop</a>
     </td>
   </tr>
 </table>
