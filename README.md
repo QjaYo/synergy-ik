@@ -4,6 +4,8 @@
 
 ### 1. Mimicking Motion Data
 
+Moore-Penrose and Weighted IK estimate a full-body pose at each frame by tracking four end-effector targets from the reference motion (both hands and both feet).
+
 <table width="100%">
   <tr>
     <td align="center" width="50%">
