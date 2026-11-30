@@ -2,7 +2,7 @@
 
 ## Demo
 
-### Mimicking Motion Data
+### 1. Mimicking Motion Data
 
 <table width="100%">
   <tr>
@@ -37,7 +37,7 @@
   </tr>
 </table>
 
-### Interactive End-Effector Control
+### 2. Interactive End-Effector Control
 
 Moore-Penrose (left) and Weighted IK (right) follow the same target.
 
