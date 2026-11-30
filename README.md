@@ -9,32 +9,32 @@ Moore-Penrose and Weighted IK estimate a full-body pose at each frame by trackin
 <table width="100%">
   <tr>
     <td align="center" width="50%">
-      <img src="docs/demo/jumping-rope.gif" width="100%" alt="Jumping rope motion demo"><br>
-      <a href="docs/demo/jumping-rope.gif">Jumping rope</a>
+      <img src="docs/demo/mimic-jumping-rope.gif" width="100%" alt="Jumping rope motion demo"><br>
+      <a href="docs/demo/mimic-jumping-rope.gif">Jumping rope</a>
     </td>
     <td align="center" width="50%">
-      <img src="docs/demo/put-down-behind.gif" width="100%" alt="Put down behind motion demo"><br>
-      <a href="docs/demo/put-down-behind.gif">Put down behind</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="docs/demo/padeburee.gif" width="100%" alt="Padeburee motion demo"><br>
-      <a href="docs/demo/padeburee.gif">Padeburee</a>
-    </td>
-    <td align="center" width="50%">
-      <img src="docs/demo/dancing-1.gif" width="100%" alt="Dancing1 motion demo"><br>
-      <a href="docs/demo/dancing-1.gif">Dancing1</a>
+      <img src="docs/demo/mimic-put-down-behind.gif" width="100%" alt="Put down behind motion demo"><br>
+      <a href="docs/demo/mimic-put-down-behind.gif">Put down behind</a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/demo/dancing-2.gif" width="100%" alt="Dancing2 motion demo"><br>
-      <a href="docs/demo/dancing-2.gif">Dancing2</a>
+      <img src="docs/demo/mimic-padeburee.gif" width="100%" alt="Padeburee motion demo"><br>
+      <a href="docs/demo/mimic-padeburee.gif">Padeburee</a>
     </td>
     <td align="center" width="50%">
-      <img src="docs/demo/run-stop.gif" width="100%" alt="Run stop motion demo"><br>
-      <a href="docs/demo/run-stop.gif">Run stop</a>
+      <img src="docs/demo/mimic-dancing1.gif" width="100%" alt="Dancing1 motion demo"><br>
+      <a href="docs/demo/mimic-dancing1.gif">Dancing1</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/demo/mimic-dancing2.gif" width="100%" alt="Dancing2 motion demo"><br>
+      <a href="docs/demo/mimic-dancing2.gif">Dancing2</a>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/demo/mimic-run-stop.gif" width="100%" alt="Run stop motion demo"><br>
+      <a href="docs/demo/mimic-run-stop.gif">Run stop</a>
     </td>
   </tr>
 </table>
