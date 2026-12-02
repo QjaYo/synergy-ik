@@ -1,56 +1,5 @@
 # Synergy-IK
 
-## Demo
-
-### 1. Mimicking Motion Data
-
-Moore-Penrose and Weighted IK estimate a full-body pose at each frame by tracking four end-effector targets from the reference motion (both hands and both feet).
-
-<table width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <img src="docs/demo/mimic-jumping-rope.gif" width="100%" alt="Jumping rope motion demo"><br>
-      <a href="docs/demo/mimic-jumping-rope.gif">Jumping rope</a>
-    </td>
-    <td align="center" width="50%">
-      <img src="docs/demo/mimic-put-down-behind.gif" width="100%" alt="Put down behind motion demo"><br>
-      <a href="docs/demo/mimic-put-down-behind.gif">Put down behind</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="docs/demo/mimic-padeburee.gif" width="100%" alt="Padeburee motion demo"><br>
-      <a href="docs/demo/mimic-padeburee.gif">Padeburee</a>
-    </td>
-    <td align="center" width="50%">
-      <img src="docs/demo/mimic-dancing1.gif" width="100%" alt="Dancing1 motion demo"><br>
-      <a href="docs/demo/mimic-dancing1.gif">Dancing1</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="docs/demo/mimic-dancing2.gif" width="100%" alt="Dancing2 motion demo"><br>
-      <a href="docs/demo/mimic-dancing2.gif">Dancing2</a>
-    </td>
-    <td align="center" width="50%">
-      <img src="docs/demo/mimic-run-stop.gif" width="100%" alt="Run stop motion demo"><br>
-      <a href="docs/demo/mimic-run-stop.gif">Run stop</a>
-    </td>
-  </tr>
-</table>
-
-### 2. Interactive End-Effector Control
-
-Moore-Penrose (left) and Weighted IK (right) follow the same target.
-
-**Hand target**
-
-![Interactive hand target control](docs/demo/interactive-hand.gif)
-
-**Foot target**
-
-![Interactive foot target control](docs/demo/interactive-foot.gif)
-
 ## Project overview
 
 SynergyIK learns state-dependent joint costs from motion data to select
@@ -108,6 +57,57 @@ W = LL^{\mathsf T} \succ 0, \qquad L_{ii} > 0.
 ### Architecture
 
 ![SynergyIK architecture showing the learned joint cost matrix, weighted IK solver, and training loss](docs/architecture.png)
+
+## Demo
+
+### 1. Mimicking Motion Data
+
+Moore-Penrose and Weighted IK estimate a full-body pose at each frame by tracking four end-effector targets from the reference motion (both hands and both feet).
+
+<table width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/demo/mimic-jumping-rope.gif" width="100%" alt="Jumping rope motion demo"><br>
+      <a href="docs/demo/mimic-jumping-rope.gif">Jumping rope</a>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/demo/mimic-put-down-behind.gif" width="100%" alt="Put down behind motion demo"><br>
+      <a href="docs/demo/mimic-put-down-behind.gif">Put down behind</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/demo/mimic-padeburee.gif" width="100%" alt="Padeburee motion demo"><br>
+      <a href="docs/demo/mimic-padeburee.gif">Padeburee</a>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/demo/mimic-dancing1.gif" width="100%" alt="Dancing1 motion demo"><br>
+      <a href="docs/demo/mimic-dancing1.gif">Dancing1</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/demo/mimic-dancing2.gif" width="100%" alt="Dancing2 motion demo"><br>
+      <a href="docs/demo/mimic-dancing2.gif">Dancing2</a>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/demo/mimic-run-stop.gif" width="100%" alt="Run stop motion demo"><br>
+      <a href="docs/demo/mimic-run-stop.gif">Run stop</a>
+    </td>
+  </tr>
+</table>
+
+### 2. Interactive End-Effector Control
+
+Moore-Penrose (left) and Weighted IK (right) follow the same target.
+
+**Hand target**
+
+![Interactive hand target control](docs/demo/interactive-hand.gif)
+
+**Foot target**
+
+![Interactive foot target control](docs/demo/interactive-foot.gif)
 
 ---
 
