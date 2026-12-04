@@ -60,7 +60,19 @@ W = LL^{\mathsf T} \succ 0, \qquad L_{ii} > 0.
 
 ## Demo
 
-### 1. Mimicking Motion Data
+### 1. Interactive End-Effector Control
+
+Moore-Penrose (left) and Weighted IK (right) follow the same target.
+
+**Hand target**
+
+![Interactive hand target control](docs/demo/interactive-hand.gif)
+
+**Foot target**
+
+![Interactive foot target control](docs/demo/interactive-foot.gif)
+
+### 2. Mimicking Motion Data
 
 Moore-Penrose and Weighted IK estimate a full-body pose at each frame by tracking four end-effector targets from the reference motion (both hands and both feet).
 
@@ -96,18 +108,6 @@ Moore-Penrose and Weighted IK estimate a full-body pose at each frame by trackin
     </td>
   </tr>
 </table>
-
-### 2. Interactive End-Effector Control
-
-Moore-Penrose (left) and Weighted IK (right) follow the same target.
-
-**Hand target**
-
-![Interactive hand target control](docs/demo/interactive-hand.gif)
-
-**Foot target**
-
-![Interactive foot target control](docs/demo/interactive-foot.gif)
 
 ---
 
