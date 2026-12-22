@@ -66,11 +66,11 @@ Moore-Penrose (left) and Weighted IK (right) follow the same target.
 
 **Hand target**
 
-![Interactive hand target control](docs/demo/interactive-hand.gif)
+https://github.com/user-attachments/assets/aef253ef-748f-45fb-9226-8997a6b405aa
 
 **Foot target**
 
-![Interactive foot target control](docs/demo/interactive-foot.gif)
+https://github.com/user-attachments/assets/ff62fc18-4239-49a4-b2c9-ed846996704c
 
 ### 2. Mimicking Motion Data
 
